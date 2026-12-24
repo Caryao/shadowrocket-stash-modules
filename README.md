@@ -7,10 +7,17 @@
 | 🚀 APP去广告ultra | 全 App 开屏广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
 | 🚀 APP去广告ultra+ | 全 App 广告融合版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
 | 🎵 汽水音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.sgmodule` |
-| 🎵 汽水音乐 Stash | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.stoverride` |
 | 🎧 酷狗音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou.sgmodule` |
 | 🎧 酷狗概念版 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
 | ▶️ YouTube / Music | 去广告+画中画+后台 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
+
+## Stash 覆写
+
+Stash 覆写 → 从 URL 安装，开 HTTPS 解密信任证书。
+
+| 模块 | 作用 | 链接 |
+| --- | --- | --- |
+| 🎵 汽水音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.stoverride` |
 
 ## 简介与注意事项
 
