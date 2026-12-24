@@ -65,4 +65,4 @@ YouTube 流量走代理才生效。
 - 关模块：小火箭 配置 → 模块 → ··· 勾选禁用；Stash 覆写列表左滑禁用。
 </details>
 
-来源：[iKeLee](https://github.com/QingRex/LoonKissSurge)、[Maasea](https://github.com/Maasea/sgmodule)、[yfamilys](https://yfamilys.com)，版权归原作者，整理：Caryao。
+来源：[iKeLee](https://github.com/QingRex/LoonKissSurge)、[Maasea](https://github.com/Maasea/sgmodule)、[yfamilys](https://yfamilys.com)，作者：iKeLee、Maasea、yfamilys、Caryao。
