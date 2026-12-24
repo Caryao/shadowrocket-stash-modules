@@ -7,6 +7,7 @@
 | 🚀 APP去广告ultra | 全 App 开屏广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
 | 🚀 APP去广告ultra+ | 全 App 广告融合版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
 | 🎵 汽水音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.sgmodule` |
+| 🎵 汽水音乐 Stash | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.stoverride` |
 | 🎧 酷狗音乐 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou.sgmodule` |
 | 🎧 酷狗概念版 | 去广告 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
 | ▶️ YouTube / Music | 去广告+画中画+后台 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
@@ -23,7 +24,7 @@
 
 ### 🎵 汽水音乐
 简介：去开屏、弹窗、播放器推广，精简首页和我的页面。
-注意：装完广告还在，把汽水音乐卸载重新下载一次再打开。
+注意：装完广告还在，把汽水音乐卸载重新下载一次再打开。Stash 版用 qishui.stoverride，覆写 → 从 URL 安装。
 
 ### 🎧 酷狗音乐 / 酷狗概念版
 简介：去开屏、弹窗、横幅、评论区和播放器广告；概念版另精简乐库和搜索页。
