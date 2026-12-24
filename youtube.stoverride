@@ -1,43 +1,32 @@
 name: |-
   YouTube 去广告
 desc: |-
-  YouTube / YouTube Music 去广告，带后台播放和画中画悬浮窗。流量走代理才生效。
+  YouTube / YouTube Music 去广告，带后台播放和画中画悬浮窗。需开启 MitM over HTTP/2 和 QUIC 回退保护，流量走代理才生效。
 author: |-
-  Maasea
+  Maasea, VirgilClyne, Choler, DivineEngine, app2smile, Caryao
 homepage: |-
-  https://github.com/Maasea/sgmodule
+  https://hub.kelee.one
 http:
   mitm:
     - "*.googlevideo.com"
     - "youtubei.googleapis.com"
+  force-http-engine:
+    - "*.googlevideo.com"
+    - "youtubei.googleapis.com"
+  url-rewrite:
+    - ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&oad - reject-200
   script:
-    - match: ^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch|log_event|config))(\?(.*))?$
+    - match: ^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch))(\?(.*))?$
       name: "youtube_response"
       type: response
       require-body: true
       binary-mode: true
-      max-size: -1
-      timeout: 60
-      argument: '{"captionLang":"off","blockUpload":true,"blockImmersive":true,"blockShorts":false,"debug":false}'
-    - match: ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&ack.*
-      name: "youtube_request"
-      type: request
-      require-body: true
-      binary-mode: true
-      max-size: -1
-      timeout: 60
-      argument: '{"captionLang":"off"}'
-    - match: ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/log_event
-      name: "youtube_request"
-      type: request
-      require-body: true
-      binary-mode: true
-      max-size: -1
-      timeout: 60
+      timeout: 20
+      argument: '{"blockUpload": false, "blockShorts": false, "blockImmersive": false, "captionLang": "zh-Hans", "lyricLang": "zh-Hans", "debug": false}'
+rules:
+  - AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,QUIC)),REJECT
+  - AND,((DOMAIN-SUFFIX,youtubei.googleapis.com),(PROTOCOL,QUIC)),REJECT
 script-providers:
   "youtube_response":
-    url: https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js
-    interval: 86400
-  "youtube_request":
-    url: https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.request.js
+    url: https://kelee.one/Resource/JavaScript/YouTube/YouTube_remove_ads/YouTube_remove_ads_response.js
     interval: 86400
