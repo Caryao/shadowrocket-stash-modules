@@ -1,18 +1,28 @@
-# 小火箭去广告模块
+# Shadowrocket / Stash 去广告模块
 
-Shadowrocket 去广告模块，装前开 HTTPS 解密信任证书，广告还在就卸载重装 App。
+小火箭和 Stash 的去广告模块，装前开 HTTPS 解密信任证书，广告还在就卸载重装 App。
+
+## 小火箭
 
 配置 → 模块 → + → 从 URL 安装
 
 | 模块 | 链接 |
 | --- | --- |
-| APP去广告ultra | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
-| APP去广告ultra+ | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
-| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.sgmodule` |
-| 酷狗音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou.sgmodule` |
-| 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
-| YouTube / Music | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
+| APP去广告ultra | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/adultra.sgmodule` |
+| APP去广告ultra+ | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/adultraplus.sgmodule` |
+| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/qishui.sgmodule` |
+| 酷狗音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/kugou.sgmodule` |
+| 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/kugou-concept.sgmodule` |
+| YouTube / Music | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/youtube.sgmodule` |
 
+## Stash
+
+覆写 → + → 从 URL 安装
+
+| 模块 | 链接 |
+| --- | --- |
+| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/qishui.stoverride` |
+| YouTube / Music | `https://raw.githubusercontent.com/Caryao/shadowrocket-stash-modules/main/youtube.stoverride` |
 
 ## 说明
 
@@ -43,7 +53,7 @@ ultra+ 的 MITM 含银行支付域名，脚本远程加载，介意隐私慎开�
 <details>
 <summary>YouTube / YouTube Music</summary>
 
-一个模块管两个 App，去视频和信息流广告，带画中画、后台播放。
+一个模块管两个 App，去视频和信息流广告，带后台播放和画中画悬浮窗。
 
 YouTube 流量走代理才生效。
 </details>
@@ -52,7 +62,7 @@ YouTube 流量走代理才生效。
 <summary>通用注意</summary>
 
 - 需要开 HTTPS 解密（MITM）并信任证书，否则不生效。
-- 关模块：配置 → 模块 → ··· 勾选禁用（没有开关）。
+- 关模块：小火箭 配置 → 模块 → ··· 勾选禁用；Stash 覆写列表左滑禁用。
 </details>
 
 来源：[iKeLee](https://github.com/QingRex/LoonKissSurge)、[Maasea](https://github.com/Maasea/sgmodule)、[yfamilys](https://yfamilys.com)，版权归原作者。

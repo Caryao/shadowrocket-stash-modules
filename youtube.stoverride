@@ -1,0 +1,38 @@
+name: |-
+  YouTube 去广告
+desc: |-
+  YouTube / YouTube Music 去广告，带后台播放和画中画悬浮窗。流量走代理才生效。
+author: |-
+  Maasea
+homepage: |-
+  https://github.com/Maasea/sgmodule
+http:
+  mitm:
+    - "*.googlevideo.com"
+    - "youtubei.googleapis.com"
+  script:
+    - match: ^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch|log_event|config))(\?(.*))?$
+      name: "youtube_response"
+      type: response
+      require-body: true
+      max-size: -1
+      timeout: 60
+    - match: ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&ack.*
+      name: "youtube_request"
+      type: request
+      require-body: true
+      max-size: -1
+      timeout: 60
+    - match: ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/log_event
+      name: "youtube_request"
+      type: request
+      require-body: true
+      max-size: -1
+      timeout: 60
+script-providers:
+  "youtube_response":
+    url: https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js
+    interval: 86400
+  "youtube_request":
+    url: https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.request.js
+    interval: 86400
