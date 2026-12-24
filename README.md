@@ -1,27 +1,19 @@
-# 去广告模块
+# 小火箭去广告模块
 
-小火箭和 Stash 的去广告模块，装前开 HTTPS 解密信任证书，广告还在就卸载重装 App。
-
-## 小火箭
+Shadowrocket 去广告模块，装前开 HTTPS 解密信任证书，广告还在就卸载重装 App。
 
 配置 → 模块 → + → 从 URL 安装
 
 | 模块 | 链接 |
 | --- | --- |
-| APP去广告ultra | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/adultra.sgmodule` |
-| APP去广告ultra+ | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/adultraplus.sgmodule` |
-| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/qishui.sgmodule` |
-| 酷狗音乐 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/kugou.sgmodule` |
-| 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/kugou-concept.sgmodule` |
-| YouTube / Music | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/youtube.sgmodule` |
+| APP去广告ultra | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
+| APP去广告ultra+ | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
+| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.sgmodule` |
+| 酷狗音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou.sgmodule` |
+| 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
+| YouTube / Music | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
 
-## Stash
-
-覆写 → + → 从 URL 安装
-
-| 模块 | 链接 |
-| --- | --- |
-| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/qishui.stoverride` |
+Stash 版在 [stash-overrides](https://github.com/Caryao/stash-overrides)。
 
 ## 说明
 
@@ -38,7 +30,7 @@ ultra+ 的 MITM 含银行支付域名，脚本远程加载，介意隐私慎开�
 
 去开屏、弹窗、播放器推广和歌曲页视频推广，精简首页和我的页面。
 
-小火箭版 qishui.sgmodule，Stash 版 qishui.stoverride，同一套规则。广告还在就卸载重装汽水。
+广告还在就卸载重装汽水。
 </details>
 
 <details>
@@ -60,9 +52,8 @@ YouTube 流量走代理才生效。
 <details>
 <summary>通用注意</summary>
 
-- 都需要开 HTTPS 解密（MITM）并信任证书，否则不生效。
-- 关模块：小火箭 配置 → 模块 → ··· 勾选禁用；Stash 覆写列表左滑禁用。
-- 广告还在就卸载重装 App。
+- 需要开 HTTPS 解密（MITM）并信任证书，否则不生效。
+- 关模块：配置 → 模块 → ··· 勾选禁用（没有开关）。
 </details>
 
 来源：[iKeLee](https://github.com/QingRex/LoonKissSurge)、[Maasea](https://github.com/Maasea/sgmodule)、[yfamilys](https://yfamilys.com)，版权归原作者。
