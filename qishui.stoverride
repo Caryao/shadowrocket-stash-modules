@@ -38,25 +38,25 @@ http:
       ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/listen-video\/reminder\? - reject-dict
   body-rewrite:
     - >-
-      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq 'if (getpath(["data"]) | has("opaque_data_enabled")) then (setpath(["data","opaque_data_enabled"]; 0)) else . end'
+      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq if (getpath(["data"]) | has("opaque_data_enabled")) then (setpath(["data","opaque_data_enabled"]; 0)) else . end
     - >-
-      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq 'if (getpath(["data"]) | has("ttnet_http_dns_enabled")) then (setpath(["data","ttnet_http_dns_enabled"]; 0)) else . end'
+      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq if (getpath(["data"]) | has("ttnet_http_dns_enabled")) then (setpath(["data","ttnet_http_dns_enabled"]; 0)) else . end
     - >-
-      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq 'if (getpath(["data"]) | has("ttnet_quic_enabled")) then (setpath(["data","ttnet_quic_enabled"]; 0)) else . end'
+      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq if (getpath(["data"]) | has("ttnet_quic_enabled")) then (setpath(["data","ttnet_quic_enabled"]; 0)) else . end
     - >-
-      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq 'if (getpath(["data"]) | has("ttnet_tt_http_dns")) then (setpath(["data","ttnet_tt_http_dns"]; 0)) else . end'
+      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq if (getpath(["data"]) | has("ttnet_tt_http_dns")) then (setpath(["data","ttnet_tt_http_dns"]; 0)) else . end
     - >-
-      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq '.data.ttnet_dispatch_actions |= map(select(.action != "dispatch" and .action != "tc"))'
+      ^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? response-jq .data.ttnet_dispatch_actions |= map(select(.action != "dispatch" and .action != "tc"))
     - >-
-      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/me\? response-jq 'delpaths([["reward_ad_banner"]])'
+      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/me\? response-jq delpaths([["reward_ad_banner"]])
     - >-
-      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/feed\/song-tab\? response-jq 'del(.items[] | select(.type == "video_track_mix"))'
+      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/feed\/song-tab\? response-jq del(.items[] | select(.type == "video_track_mix"))
     - >-
-      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/card\? response-jq 'delpaths([["preview_guide"]])'
+      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/card\? response-jq delpaths([["preview_guide"]])
     - >-
-      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/card\? response-jq 'del(.card_items[] | select(has("priority_display")))'
+      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/card\? response-jq del(.card_items[] | select(has("priority_display")))
     - >-
-      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/more-panel\? response-jq '.blocks |= map(select(.type != "related_video"))'
+      ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/more-panel\? response-jq .blocks |= map(select(.type != "related_video"))
   script:
     - match: ^https:\/\/(beta-luna\.douyin|api5-lq\.qishui)\.com\/luna\/me\/recently-played-media\?
       name: "qishui_remove_ads"
