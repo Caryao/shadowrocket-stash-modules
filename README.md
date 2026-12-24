@@ -25,10 +25,44 @@
 
 ## 说明
 
-- **ultra / ultra+**：全 App 开屏弹窗广告，ultra 轻量、ultra+ 全量，二选一别叠开。ultra+ 的 MITM 含银行支付域名，介意隐私慎开。
-- **汽水音乐**：去开屏、弹窗、播放器推广，精简首页。广告还在就卸载重装汽水。
-- **酷狗 / 概念版**：去开屏、弹窗、横幅广告。用哪个装哪个。
-- **YouTube**：去广告带画中画后台，流量走代理才生效。
+<details>
+<summary>APP去广告 ultra / ultra+</summary>
+
+全 App 开屏弹窗广告，ultra 轻量（1176 行）、ultra+ 全量（5301 行），二选一别叠开。
+
+ultra+ 的 MITM 含银行支付域名，脚本远程加载，介意隐私慎开；规则多耗电，App 异常先关它。
+</details>
+
+<details>
+<summary>汽水音乐</summary>
+
+去开屏、弹窗、播放器推广和歌曲页视频推广，精简首页和我的页面。
+
+小火箭版 qishui.sgmodule，Stash 版 qishui.stoverride，同一套规则。广告还在就卸载重装汽水。
+</details>
+
+<details>
+<summary>酷狗音乐 / 酷狗概念版</summary>
+
+去开屏、弹窗、横幅、评论区和播放器广告；概念版另精简乐库和搜索页。
+
+用哪个版本装哪个，别两个都开。
+</details>
+
+<details>
+<summary>YouTube / YouTube Music</summary>
+
+一个模块管两个 App，去视频和信息流广告，带画中画、后台播放。
+
+YouTube 流量走代理才生效。
+</details>
+
+<details>
+<summary>通用注意</summary>
+
+- 都需要开 HTTPS 解密（MITM）并信任证书，否则不生效。
 - 关模块：小火箭 配置 → 模块 → ··· 勾选禁用；Stash 覆写列表左滑禁用。
+- 广告还在就卸载重装 App。
+</details>
 
 来源：[iKeLee](https://github.com/QingRex/LoonKissSurge)、[Maasea](https://github.com/Maasea/sgmodule)、[yfamilys](https://yfamilys.com)，版权归原作者。
