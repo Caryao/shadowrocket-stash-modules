@@ -13,7 +13,6 @@ Shadowrocket 去广告模块，装前开 HTTPS 解密信任证书，广告还在
 | 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
 | YouTube / Music | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
 
-Stash 版在 [stash-overrides](https://github.com/Caryao/stash-overrides)。
 
 ## 说明
 
