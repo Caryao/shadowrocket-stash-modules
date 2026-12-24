@@ -8,12 +8,12 @@
 
 | 模块 | 链接 |
 | --- | --- |
-| APP去广告ultra | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultra.sgmodule` |
-| APP去广告ultra+ | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/adultraplus.sgmodule` |
-| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.sgmodule` |
-| 酷狗音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou.sgmodule` |
-| 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/kugou-concept.sgmodule` |
-| YouTube / Music | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/youtube.sgmodule` |
+| APP去广告ultra | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/adultra.sgmodule` |
+| APP去广告ultra+ | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/adultraplus.sgmodule` |
+| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/qishui.sgmodule` |
+| 酷狗音乐 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/kugou.sgmodule` |
+| 酷狗概念版 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/kugou-concept.sgmodule` |
+| YouTube / Music | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/youtube.sgmodule` |
 
 ## Stash
 
@@ -21,7 +21,7 @@
 
 | 模块 | 链接 |
 | --- | --- |
-| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/shadowrocket-modules/main/qishui.stoverride` |
+| 汽水音乐 | `https://raw.githubusercontent.com/Caryao/adblock-modules/main/qishui.stoverride` |
 
 ## 说明
 
