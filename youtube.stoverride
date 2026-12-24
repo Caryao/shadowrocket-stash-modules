@@ -15,18 +15,21 @@ http:
       name: "youtube_response"
       type: response
       require-body: true
+      binary-body-mode: true
       max-size: -1
       timeout: 60
     - match: ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&ack.*
       name: "youtube_request"
       type: request
       require-body: true
+      binary-body-mode: true
       max-size: -1
       timeout: 60
     - match: ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/log_event
       name: "youtube_request"
       type: request
       require-body: true
+      binary-body-mode: true
       max-size: -1
       timeout: 60
 script-providers:
