@@ -55,7 +55,7 @@ ultra+ 的 MITM 含银行支付域名，脚本远程加载，介意隐私慎开�
 
 一个模块管两个 App，去视频和信息流广告，带后台播放和画中画悬浮窗。
 
-YouTube 流量走代理才生效。
+需开启 MitM over HTTP/2 和 QUIC 回退保护，流量走代理才生效。
 </details>
 
 <details>
