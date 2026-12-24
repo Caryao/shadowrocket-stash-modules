@@ -1,6 +1,6 @@
 # Shadowrocket / Stash 去广告模块
 
-小火箭和 Stash 的去广告模块，装前开 HTTPS 解密信任证书，广告还在就卸载重装 App。
+小火箭和 Stash 的去广告模块，装前开 HTTPS 解密信任证书，广告还在就卸载重装 App。没跳过广告就退掉 App 后台，重新点一次。
 
 ## 小火箭
 
